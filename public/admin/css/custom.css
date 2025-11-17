@@ -1,0 +1,7 @@
+header.header {
+  background-color: #343a40; /* keep dark tone */
+  border-bottom: 2px solid #ffc107; /* thin border highlight */
+}
+.navbar-brand {
+  padding: 10px; /* remove extra spacing */
+}
